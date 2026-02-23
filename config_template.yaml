@@ -1,0 +1,45 @@
+# Personal Finance Model Configuration Template
+# Copy this file to data/config.yaml and add your actual values.
+# DO NOT commit data/config.yaml to Git.
+
+simulation:
+  start_year: 2025
+  end_year: 2055
+  inflation_rate: 0.02
+  market_return_rate: 0.05
+  tax_rate: 0.25 # Simplified average tax rate
+
+person_a:
+  name: "Alice"
+  initial_net_worth: 50000
+  annual_income: 80000
+  annual_expenses: 40000
+  income_growth_rate: 0.03
+  expense_growth_rate: 0.02 # Generally tied to inflation but can differ
+
+person_b:
+  name: "Bob"
+  initial_net_worth: 30000
+  annual_income: 70000
+  annual_expenses: 35000
+  income_growth_rate: 0.03
+  expense_growth_rate: 0.02
+
+# Optional Events that impact cash flows (e.g., buying a house, having a child, sabbatical)
+events:
+  - name: "Buy House"
+    year: 2030
+    person_a_cost: -50000 # Down payment portion
+    person_b_cost: -50000
+    person_a_income_change: 0
+    person_b_income_change: 0
+    person_a_expense_change: 10000 # Increased annual expenses (mortgage, maintenance)
+    person_b_expense_change: 10000
+  - name: "Sabbatical Year Bob"
+    year: 2035
+    person_a_cost: 0
+    person_b_cost: 0
+    person_a_income_change: 0
+    person_b_income_change: -70000 # Bob takes a year off
+    person_a_expense_change: 0
+    person_b_expense_change: -10000 # Reduced expenses during sabbatical

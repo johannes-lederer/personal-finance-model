@@ -1,0 +1,20 @@
+[project]
+name = "personal-finance-model"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Johannes Lederer",email = "johanneslederer@outlook.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas (<3)",
+    "streamlit (>=1.54.0,<2.0.0)",
+    "plotly (>=6.5.2,<7.0.0)",
+    "pyyaml (>=6.0.3,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
